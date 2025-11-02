@@ -1,0 +1,24 @@
+.message {
+  margin: 8px 0;
+  display: flex;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.bot {
+  justify-content: flex-start;
+}
+
+.message-text {
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #e0e0e0;
+}
+
+.message.user .message-text {
+  background-color: #4caf50;
+  color: white;
+}
